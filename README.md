@@ -27,6 +27,10 @@ Mais detalhes na [definição do problema](docs/01-discovery/problem-statement.m
 - [ ] Cancelar com segurança pelo padrão RFC 8058 (one-click)
 - [ ] Mostrar o resultado de cada cancelamento
 
+## Configuração
+
+Ainda não há código para executar. Quando a ferramenta estiver pronta, cada pessoa vai precisar criar o próprio projeto no Google Cloud e as próprias credenciais OAuth, porque o app roda na sua máquina e não existe um serviço público por trás dele. O passo a passo está em [Configuração do Google Cloud](docs/setup/google-cloud.md).
+
 ## Documentação
 
 | Documento | O que tem |
@@ -36,6 +40,7 @@ Mais detalhes na [definição do problema](docs/01-discovery/problem-statement.m
 | [Pesquisa de concorrentes](docs/01-discovery/market-research.md) | Ferramentas parecidas e o que muda aqui |
 | [Visão e escopo](docs/01-discovery/project-vision.md) | O que entra, o que fica de fora, hipóteses e riscos |
 | [Requisitos](docs/02-requirements/srs.md) | Requisitos e prioridades |
+| [Configuração do Google Cloud](docs/setup/google-cloud.md) | Como criar o projeto, definir o escopo e gerar as credenciais OAuth |
 
 ## Tecnologias
 
